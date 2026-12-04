@@ -1,8 +1,6 @@
-# Codegnan — DA-VSP-004, DA-VSP-005 & DA-VSP-006
+
 
 ## Statistics for Data Analysis | Learning Journey
-
-Welcome to the statistics learning hub for **DA-VSP-004, DA-VSP-005, and DA-VSP-006** at **Codegnan IT Solutions, Visakhapatnam**.
 
 This learning journey takes you from the foundations of linear algebra and probability to descriptive statistics, probability distributions, sampling, and hypothesis testing. Use this README to follow the syllabus, access class materials, revise concepts, and organise your practice.
 
@@ -10,28 +8,6 @@ Our goal is simple: understand the concept, work through the calculation, implem
 
 **Learn the concept. Calculate it yourself. Verify it with Python. Interpret the result.**
 
-## 👨‍🏫 Your Trainer
-
-**Saketh Kallepu**
-
-**Co-Founder | Codegnan IT Solutions**
-
-A Master in Computational Intelligence from K.L. University, certified as an Azure AI Engineer and a Microsoft Certified Trainer, and formerly a Data Science Consultant for the Andhra Pradesh State Skill Development Corporation (APSSDC) — blended with a passion for nurturing the meaning of education with technology.
-
-With 9 years of teaching expertise in Machine Learning, Data Analytics, and Natural Language Processing, he believes in teaching all functionalities to the core, making his life's motto to train students to be Data Scientists rather than Data Engineers. With a vision of building a better society using technological innovation, he joined Codegnan in 2019 to bring out and enrich the essence of Technical Education with industrial excellence. His ambition is to make Codegnan the Centre of Excellence for Lead India.
-
-**Certifications:**
-
-- Microsoft Certified: Azure AI Fundamentals (AI-900)
-- Microsoft Certified: JavaScript Developer
-- Microsoft Certified: MySQL
-- HPE Certifications — Machine Learning and Python
-
-🏢 Codegnan IT Solutions, Vijayawada / Hyderabad / Visakhapatnam
-
-💼 LinkedIn — Saketh Kallepu
-
-📫 saketh@codegnan.com
 
 ## 📚 Statistics Learning Roadmap
 
@@ -126,7 +102,7 @@ You should be able to:
 - Use Python to calculate statistics, visualise data, and communicate findings.
 - Build the statistical foundation needed for data analysis and machine learning.
 
-## ⭐ A Note to DA-VSP-004, DA-VSP-005 & DA-VSP-006
+
 
 Statistics becomes easier when you connect every formula to a question about data. Start with a small example, understand each calculation, and use Python to explore what changes when the data changes.
 
